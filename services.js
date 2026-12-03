@@ -112,8 +112,8 @@ const SERVICES = {
         {
           "name": "Co-op Taxi — public demo",
           "icon": "🚕",
-          "desc": "Driver + navigator on two devices (Render, wakes in ~1 min)",
-          "url": "https://co-op-taxi.onrender.com/"
+          "desc": "Settings page: pick settings → QR; the student who scans hosts the room (Render, wakes in ~1 min)",
+          "url": "https://co-op-taxi.onrender.com/?host"
         },
         {
           "name": "ESL Bomb Squad — public demo",
