@@ -128,6 +128,12 @@ const SERVICES = {
           "url": "https://teacherjeremyford.github.io/esl-guess-who/"
         },
         {
+          "name": "ESL Space Crew — public demo",
+          "icon": "🚀",
+          "desc": "Teacher page: pick settings → QR; students join on their phones and shout commands to each other (Render, wakes in ~1 min)",
+          "url": "https://esl-space-crew.onrender.com/"
+        },
+        {
           "name": "Grade Agent — public demo",
           "icon": "🎙️",
           "desc": "Voice grading with fake data, OpenAI voice (Render, password, wakes in ~1 min)",
