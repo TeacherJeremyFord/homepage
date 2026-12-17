@@ -67,27 +67,17 @@ const SERVICES = {
         {
           "name": "LlamaForge",
           "icon": "🔥",
-          "desc": "Local models on Winterdragon"
+          "desc": "Local models"
         },
         {
           "name": "Scriptcast",
           "icon": "🎙️",
-          "desc": "Script or document → audio, a voice per character (Winterdragon)"
+          "desc": "Script or document → audio, a voice per character"
         },
         {
           "name": "DeepSeek Harness",
           "icon": "🐋",
           "desc": "dsh web profile"
-        }
-      ]
-    },
-    {
-      "name": "Let's Play",
-      "services": [
-        {
-          "name": "Foundry VTT",
-          "icon": "🎲",
-          "desc": "7th Sea (public, password-protected)"
         }
       ]
     },
@@ -102,7 +92,7 @@ const SERVICES = {
         {
           "name": "LlamaForge",
           "icon": "🔥",
-          "desc": "Local models on Winterdragon"
+          "desc": "Local models"
         }
       ]
     },
@@ -140,52 +130,6 @@ const SERVICES = {
           "url": "https://grade-agent-demo.onrender.com/"
         }
       ]
-    },
-    {
-      "name": "Behind the scenes",
-      "services": [
-        {
-          "name": "Hermes gateway",
-          "desc": "Messaging platforms"
-        },
-        {
-          "name": "Hermes serve",
-          "desc": "Remote client gateway"
-        },
-        {
-          "name": "Vision OCR",
-          "desc": "Local OCR endpoint"
-        },
-        {
-          "name": "Foundry relay",
-          "desc": "Hermes ↔ Foundry bridge"
-        },
-        {
-          "name": "Foundry auth proxy",
-          "desc": "Caddy in front of Foundry (public funnel → here)"
-        },
-        {
-          "name": "Foundry login gate",
-          "desc": "Login page + 3-strikes lockout"
-        },
-        {
-          "name": "LlamaForge tunnel",
-          "desc": "Tunnel to Winterdragon"
-        },
-        {
-          "name": "Ollama",
-          "desc": "Local models"
-        },
-        {
-          "name": "Google Drive",
-          "desc": "Drive mount"
-        },
-        {
-          "name": "Grades backup",
-          "desc": "Watches ~/teaching/grades"
-        }
-      ],
-      "background": true
     }
   ]
 };

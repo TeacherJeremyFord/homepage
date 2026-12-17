@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dragonclaw Home</title>
+<title>Home</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐉</text></svg>">
 <style>
 :root {
@@ -64,7 +64,7 @@ footer { margin-top: 32px; color: var(--muted); font-size: 12.5px; display: flex
 <main>
   <header>
     <div>
-      <h1 id="greet">Dragonclaw</h1>
+      <h1 id="greet">Home</h1>
       <div class="sub"><span id="date"></span> · <span class="summary" id="summary">checking…</span></div>
     </div>
     <input id="search" type="search" placeholder="Search services  ( / )" autocomplete="off" aria-label="Search services">
@@ -72,12 +72,12 @@ footer { margin-top: 32px; color: var(--muted); font-size: 12.5px; display: flex
   <div id="sections"></div>
   <footer>
     <span id="checked"></span>
-    <span>Dragonclaw home server</span>
+    <span>Home server</span>
   </footer>
 </main>
 <script src="services.js"></script>
 <script>
-// Showcase copy of the Dragonclaw homepage. Only the Demos cards are real:
+// Showcase copy of the homepage. Only the Demos cards are real:
 // they link out and their status dots are genuinely checked from the browser.
 // Every other card is for show: always "running", and clicking it does nothing.
 const $ = s => document.querySelector(s);
@@ -160,7 +160,7 @@ async function refresh() {
   busy = true;
   await Promise.all(live.map(s => check(s).then(() => { summary(); render(); })));
   busy = false;
-  $("#checked").textContent = "Checked " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" }) + " · Tailscale connected";
+  $("#checked").textContent = "Checked " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
 }
 
 greet();
